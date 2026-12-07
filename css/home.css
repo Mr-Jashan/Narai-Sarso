@@ -1,0 +1,68 @@
+/* home.css — index.html */
+
+.hero {
+  padding: var(--sp-7) 0 var(--sp-6);
+  background: linear-gradient(180deg, #f0c040 0%, #f3e8d2 45%, var(--c-cream) 100%);
+  text-align: center;
+}
+
+.hero-kicker {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--c-brown);
+  margin: 0 0 var(--sp-2);
+}
+
+.hero h1 { max-width: 20ch; margin-inline: auto; }
+
+.hero-lede {
+  max-width: 44ch;
+  margin-inline: auto;
+  font-size: 1.15rem;
+}
+
+.hero .btn { margin: var(--sp-2) var(--sp-1) 0; }
+
+.hero-art {
+  display: block;
+  margin: var(--sp-6) auto 0;
+  max-width: 34rem;
+}
+
+/* feature cards */
+.card-icon {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto var(--sp-4);
+}
+
+/* brand strip */
+.brand-strip {
+  background: var(--c-brown-dark);
+  padding: var(--sp-5) 0;
+}
+
+.brand-strip__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  text-align: center;
+  color: var(--c-cream-soft);
+  font-size: 0.95rem;
+}
+
+.brand-strip__list strong { color: var(--c-mustard); }
+
+/* footer CTA */
+.cta { background: var(--c-cream-soft); }
+
+@media (min-width: 48rem) {
+  .brand-strip__list {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: var(--sp-4);
+  }
+}

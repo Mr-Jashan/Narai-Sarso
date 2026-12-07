@@ -1,0 +1,83 @@
+/* product.css — product.html */
+
+.product-grid {
+  display: grid;
+  gap: var(--sp-6);
+  grid-template-columns: 1fr;
+  align-items: center;
+}
+
+.product-art { text-align: center; }
+
+.product-art svg {
+  width: min(60vw, 16rem);
+  height: auto;
+  margin-inline: auto;
+}
+
+.product-kicker {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--c-brown);
+  margin: 0 0 var(--sp-2);
+}
+
+.product-lede { font-size: 1.1rem; }
+
+.benefits {
+  padding-left: 1.2rem;
+  margin-bottom: var(--sp-5);
+}
+
+.benefits li { margin-bottom: var(--sp-2); }
+
+/* size chips: display-only, highlight via aria-pressed */
+.size-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-2);
+}
+
+.chip {
+  font: inherit;
+  font-weight: 600;
+  padding: var(--sp-2) var(--sp-4);
+  border: 2px solid var(--c-mustard-deep);
+  border-radius: 999px;
+  background: var(--c-white);
+  color: var(--c-brown-dark);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.chip:hover { background: var(--c-cream-soft); }
+
+.chip[aria-pressed="true"] {
+  background: var(--c-mustard);
+  color: var(--c-ink);
+  transform: scale(1.05);
+}
+
+.size-note {
+  font-size: 0.85rem;
+  color: var(--c-brown);
+  margin-bottom: var(--sp-5);
+}
+
+.card-icon {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto var(--sp-4);
+}
+
+.usage { text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .chip, .chip[aria-pressed="true"] { transition: none; transform: none; }
+}
+
+@media (min-width: 48rem) {
+  .product-grid { grid-template-columns: 0.8fr 1.2fr; }
+  .usage .card-icon { width: 96px; height: 96px; }
+}

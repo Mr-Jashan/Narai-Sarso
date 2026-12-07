@@ -1,0 +1,36 @@
+/* team.css — team.html */
+
+.page-kicker {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--c-brown);
+  margin: 0 0 var(--sp-2);
+}
+
+.team-card { text-align: center; }
+
+.team-card .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin: 0 auto var(--sp-4);
+}
+
+.team-card h3 { margin-bottom: var(--sp-1); }
+
+.team-card .role {
+  font-weight: 700;
+  color: var(--c-mustard-deep);
+  margin: 0 0 var(--sp-2);
+}
+
+.team-card .bio {
+  margin: 0;
+  color: var(--c-brown);
+  font-size: 0.95rem;
+}
+
+/* two columns on tablet keeps cards comfortable at 6 items */
+@media (min-width: 48rem) {
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+}

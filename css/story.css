@@ -1,0 +1,96 @@
+/* story.css — story.html */
+
+.page-kicker {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--c-brown);
+  margin: 0 0 var(--sp-2);
+}
+
+.page-lede { font-size: 1.15rem; }
+
+.story-art {
+  display: block;
+  margin: 0 auto;
+  max-width: 30rem;
+}
+
+.story-text { max-width: 46ch; }
+
+/* pull-quote */
+.pullquote { background: var(--c-cream-soft); }
+
+.pullquote blockquote {
+  margin: 0 auto;
+  max-width: 34ch;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 4vw, 1.7rem);
+  line-height: 1.35;
+  color: var(--c-brown-dark);
+}
+
+.pullquote cite {
+  display: block;
+  margin-top: var(--sp-4);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-style: normal;
+  color: var(--c-brown);
+}
+
+/* timeline */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  max-width: 38rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.4rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 3px;
+  background: var(--c-mustard);
+  border-radius: 3px;
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 var(--sp-6) var(--sp-6);
+}
+
+.timeline li:last-child { padding-bottom: 0; }
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.35rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background: var(--c-mustard-deep);
+  border: 3px solid var(--c-cream);
+  box-shadow: 0 0 0 2px var(--c-mustard-deep);
+}
+
+.timeline__year {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--c-mustard-deep);
+  margin-bottom: var(--sp-1);
+}
+
+.timeline h3 { margin: 0 0 var(--sp-2); }
+
+.timeline p { margin: 0; }
+
+@media (min-width: 48rem) {
+  .timeline { margin-inline: auto; }
+  .timeline li { padding-left: var(--sp-7); }
+}

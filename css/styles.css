@@ -1,0 +1,314 @@
+/* ==========================================================================
+   Narai Sarso — shared design system (styles.css)
+   Mobile-first. No framework, no preprocessor.
+   ========================================================================== */
+
+/* 1. Variables: color, type, spacing scale -------------------------------- */
+:root {
+  --c-mustard:        #d4a017;  /* mustard yellow */
+  --c-mustard-deep:   #a87d0f;
+  --c-brown-dark:     #3e2a1a;  /* warm earthy brown */
+  --c-brown:          #6b4a2c;
+  --c-cream:          #faf3e3;
+  --c-cream-soft:     #f3e8d2;
+  --c-ink:            #2a1c10;
+  --c-white:          #ffffff;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* spacing scale: 4px base */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(62, 42, 26, 0.12);
+  --maxw: 68rem;
+}
+
+/* 2. Base reset ----------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--c-ink);
+  background: var(--c-cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { max-width: 100%; display: block; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  color: var(--c-brown-dark);
+  margin: 0 0 var(--sp-4);
+  font-weight: 700;
+}
+h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); }
+h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 var(--sp-4); }
+
+a { color: var(--c-mustard-deep); text-underline-offset: 3px; }
+a:hover { color: var(--c-brown); }
+
+ul { padding-left: 1.2rem; }
+
+:focus-visible { outline: 3px solid var(--c-mustard); outline-offset: 2px; }
+
+/* 3. Container ------------------------------------------------------------ */
+.container {
+  width: min(100% - 2 * var(--sp-4), var(--maxw));
+  margin-inline: auto;
+}
+
+/* 4. Header / nav (styles used by js/nav.js) -------------------------------
+   nav.js injects: header.site-header > .container > .nav-inner
+   with .site-logo, nav.site-nav (links + .nav-toggle button)               */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--c-cream-soft);
+  border-bottom: 3px solid var(--c-mustard);
+  box-shadow: var(--shadow);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: var(--sp-3) 0;
+  min-height: 3.5rem;
+}
+
+.site-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--c-brown-dark);
+}
+.site-logo svg { width: 2.25rem; height: 2.25rem; }
+
+.site-nav {
+  display: none;          /* mobile: hidden until .open */
+  width: 100%;
+  flex-basis: 100%;
+}
+
+.site-nav.open {
+  display: block;
+  padding-bottom: var(--sp-3);
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.site-nav a {
+  display: block;
+  padding: var(--sp-2) var(--sp-3);
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--c-brown-dark);
+  border-radius: var(--radius);
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  background: var(--c-mustard);
+  color: var(--c-ink);
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid var(--c-brown-dark);
+  border-radius: var(--radius);
+  background: transparent;
+  cursor: pointer;
+}
+.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
+  display: block; width: 1.25rem; height: 2px;
+  background: var(--c-brown-dark); border-radius: 2px;
+  transition: transform 0.2s ease;
+}
+.nav-toggle span { position: relative; }
+.nav-toggle span::before, .nav-toggle span::after {
+  content: ""; position: absolute; left: 0;
+}
+.nav-toggle span::before { top: -6px; }
+.nav-toggle span::after  { top: 6px; }
+.nav-toggle[aria-expanded="true"] span { transform: rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span::before { opacity: 0; }
+.nav-toggle[aria-expanded="true"] span::after  { top: 0; transform: rotate(-90deg); }
+
+/* 5. Footer (injected by nav.js: footer.site-footer) ----------------------- */
+.site-footer {
+  background: var(--c-brown-dark);
+  color: var(--c-cream-soft);
+  margin-top: var(--sp-8);
+  padding: var(--sp-6) 0;
+}
+
+.site-footer h2, .site-footer h3 { color: var(--c-cream); font-size: 1.1rem; }
+
+.site-footer a { color: var(--c-cream-soft); text-decoration: none; }
+.site-footer a:hover { color: var(--c-mustard); text-decoration: underline; }
+
+.footer-grid {
+  display: grid;
+  gap: var(--sp-5);
+}
+
+.footer-bottom {
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-4);
+  border-top: 1px solid rgba(250, 243, 227, 0.25);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* 6. Sections ------------------------------------------------------------- */
+.section { padding: var(--sp-6) 0; }
+.section--alt { background: var(--c-cream-soft); }
+.section-head { text-align: center; margin-bottom: var(--sp-5); }
+
+/* 7. Cards ---------------------------------------------------------------- */
+.card {
+  background: var(--c-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--sp-5);
+  border-top: 4px solid var(--c-mustard);
+}
+.card h3 { margin-top: 0; }
+
+/* 8. Buttons ---------------------------------------------------------------- */
+.btn {
+  display: inline-block;
+  padding: var(--sp-3) var(--sp-5);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  border-radius: var(--radius);
+  border: 2px solid var(--c-mustard-deep);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn--primary { background: var(--c-mustard); color: var(--c-ink); }
+.btn--primary:hover { background: var(--c-mustard-deep); color: var(--c-white); }
+
+.btn--ghost { background: transparent; color: var(--c-mustard-deep); }
+.btn--ghost:hover { background: var(--c-mustard); color: var(--c-ink); }
+
+.btn:active { transform: scale(0.97); }
+
+/* 9. Grid ------------------------------------------------------------------- */
+.grid {
+  display: grid;
+  gap: var(--sp-5);
+  grid-template-columns: 1fr;
+}
+
+/* 10. Fade-in on scroll (IntersectionObserver in nav.js adds .in) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.reveal.in { opacity: 1; transform: none; }
+
+/* Respect users who prefer no motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .btn, .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
+    transition: none;
+  }
+}
+
+/* 11. Larger screens (tablet and up) ---------------------------------------- */
+@media (min-width: 48rem) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 64rem) {
+  .nav-toggle { display: none; }          /* hamburger off on laptop */
+  .site-nav {
+    display: block;
+    flex-basis: auto;
+    width: auto;
+  }
+  .site-nav ul { flex-direction: row; gap: var(--sp-2); }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+  .section { padding: var(--sp-7) 0; }
+}
+
+/* 12. Shared extras (injected markup + forms) ------------------------------- */
+.site-logo small,
+.site-footer h3 small {
+  display: block;
+  font-size: 0.7em;
+  font-weight: 400;
+  color: var(--c-brown);
+  line-height: 1.1;
+}
+
+form label { font-weight: 600; }
+
+input[type="text"], input[type="email"], input[type="tel"], textarea {
+  width: 100%;
+  padding: var(--sp-2) var(--sp-3);
+  font: inherit;
+  color: var(--c-ink);
+  background: var(--c-white);
+  border: 2px solid var(--c-cream-soft);
+  border-radius: var(--radius);
+}
+input:focus, textarea:focus {
+  border-color: var(--c-mustard);
+  outline: none;
+}
+
+.team-card .avatar,
+.card .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin: 0 auto var(--sp-4);
+}
+
+.team-card { text-align: center; }
