@@ -1,63 +1,56 @@
-/* contact.css — contact.html */
+﻿/* contact.css — Contact page specific styles */
 
-.page-kicker {
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  color: var(--c-brown);
-  margin: 0 0 var(--sp-2);
+/* WhatsApp cards grid */
+.wa-cards {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
 }
 
-/* WhatsApp CTA card */
+@media (min-width: 48rem) {
+  .wa-cards { grid-template-columns: repeat(3, 1fr); }
+}
+
 .wa-card {
   background: var(--c-white);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  border-top: 4px solid var(--wa-green, #1faa54);
+  padding: 1.5rem;
+  border-top: 4px solid #1faa54;
   text-align: center;
-  padding: var(--sp-6) var(--sp-4);
-  margin-bottom: var(--sp-6);
-  max-width: 36rem;
-  margin-inline: auto;
 }
 
 .wa-icon {
-  width: 72px;
-  height: 72px;
-  margin: 0 auto var(--sp-4);
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 1rem;
+  display: block;
 }
 
-.wa-card h2 { margin-bottom: var(--sp-2); }
-
-.wa-card > p:not(.wa-btn-wrap) {
-  max-width: 40ch;
-  margin-inline: auto;
+.wa-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: .4rem;
 }
 
-/* WhatsApp-green button that still sits in the earthy theme */
+.wa-card p { font-size: .95rem; color: var(--c-brown); }
+
+.wa-btn-wrap { margin-top: 1rem; }
+
 .wa-btn {
   background: #1faa54;
-  border-color: #178044;
-  color: #faf3e3;
-  font-size: 1.1rem;
-  padding: var(--sp-3) var(--sp-6);
+  color: #fff;
+  border-color: #1faa54;
+  display: inline-flex;
+  align-items: center;
 }
 
 .wa-btn:hover {
-  background: #178044;
-  color: #ffffff;
+  background: #178040;
+  border-color: #178040;
+  color: #fff;
 }
 
-.wa-note {
-  font-size: 0.85rem;
-  color: var(--c-brown);
-}
+/* Details grid */
+.details { margin-top: 2rem; }
 
-/* details cards */
-.details address {
-  font-style: normal;
-  line-height: 1.7;
-}
-
-@media (min-width: 48rem) {
-  .wa-card { padding: var(--sp-7) var(--sp-6); }
-}
+.details address { font-style: normal; line-height: 1.7; }
