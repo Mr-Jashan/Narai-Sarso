@@ -1,19 +1,19 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Narai Sarso — Pure Kachi Ghani Mustard Oil</title>
-  <meta name="description" content="Narai Sarso brings pure kachi ghani mustard oil from Indian mustard fields to your kitchen. Honest, warm, earthy.">
+  <title>Narai Sarso — Pure Mustard Oil</title>
+  <meta name="description" content="Narai Sarso pure mustard oil. Made the old way, from fields we know. For your kitchen, your skin, your family.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Narai Sarso">
-  <meta property="og:title" content="Narai Sarso — Pure Kachi Ghani Mustard Oil">
-  <meta property="og:description" content="Pure kachi ghani mustard oil, from Indian fields to your kitchen.">
+  <meta property="og:title" content="Narai Sarso — Pure Mustard Oil">
+  <meta property="og:description" content="Pure mustard oil made the old way. From a seed to a flower to a seed again.">
   <meta property="og:url" content="https://example.com/index.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/home.css">
 </head>
@@ -27,7 +27,7 @@
           <path d="M24 8c-6 6-9 12-9 18a9 9 0 0 0 18 0c0-6-3-12-9-18z" fill="#faf3e3"/>
           <path d="M24 14c-3.5 4-5 8-5 11a5 5 0 0 0 10 0c0-3-1.5-7-5-11z" fill="#d4a017"/>
         </svg>
-        <span>Narai Sarso <small lang="hi">नराई सरसों</small></span>
+        <span>Narai Sarso</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span></button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
@@ -46,139 +46,321 @@
 
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="container">
-        <p class="hero-kicker reveal" lang="hi">नराई सरसों · since 1987</p>
-        <h1 class="reveal">The mustard oil your kitchen remembers.</h1>
-        <p class="hero-lede reveal">Cold-pressed the old way, in a wooden ghani.
-          Golden, pungent, honest. From our fields to your tadka.</p>
-        <p class="reveal">
-          <a class="btn btn--primary" href="product.html">View our oil</a>
-          <a class="btn btn--ghost" href="story.html">Our story</a>
-        </p>
-        <svg class="hero-art reveal" viewBox="0 0 320 150" role="img" aria-label="A warm sun over a field of yellow mustard flowers">
-          <circle cx="260" cy="38" r="22" fill="#e0a020"/>
-          <g stroke="#e0a020" stroke-width="3" opacity=".5">
-            <path d="M260 6v-8"/><path d="M232 20l-7-7"/><path d="M288 20l7-7"/>
-          </g>
-          <rect y="80" width="320" height="70" fill="#d4a017"/>
-          <rect y="80" width="320" height="10" fill="#e8c94a"/>
-          <g stroke="#6b4a2c" stroke-width="3">
-            <path d="M20 150V92"/><path d="M55 150V88"/><path d="M90 150V94"/>
-            <path d="M125 150V90"/><path d="M160 150V88"/><path d="M195 150V92"/>
-            <path d="M230 150V90"/><path d="M265 150V94"/><path d="M300 150V92"/>
-          </g>
-          <g fill="#3e2a1a" opacity=".55">
-            <circle cx="20" cy="92" r="4"/><circle cx="55" cy="88" r="4"/><circle cx="90" cy="94" r="4"/>
-            <circle cx="125" cy="90" r="4"/><circle cx="160" cy="88" r="4"/><circle cx="195" cy="92" r="4"/>
-            <circle cx="230" cy="90" r="4"/><circle cx="265" cy="94" r="4"/><circle cx="300" cy="92" r="4"/>
-          </g>
-        </svg>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-tagline reveal">Pure. Healthy. Fresh.</p>
+          <h1 class="reveal">the mustard oil your body remembers.</h1>
+          <p class="hero-lede reveal">From a seed to a flower to a seed again —<br>only to serve you the purest mustard experience.</p>
+          <div class="hero-cta reveal">
+            <a class="btn btn--primary" href="product.html">Our products</a>
+            <a class="btn btn--ghost" href="story.html">Our story</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-hidden="true">
+          <!-- Mustard field: tall golden stems with flowers, warm sun -->
+          <svg viewBox="0 0 360 420" role="img" aria-label="A golden mustard field under a warm sun">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fdf4dc"/>
+                <stop offset="1" stop-color="#f7e9c0"/>
+              </linearGradient>
+              <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#c8960e"/>
+                <stop offset="1" stop-color="#8a650a"/>
+              </linearGradient>
+            </defs>
+            <!-- sky -->
+            <rect width="360" height="420" fill="url(#sky)"/>
+            <!-- sun -->
+            <circle cx="290" cy="58" r="34" fill="#f0c040" opacity=".85"/>
+            <g stroke="#f0c040" stroke-width="3" opacity=".45">
+              <line x1="290" y1="14" x2="290" y2="4"/>
+              <line x1="318" y1="30" x2="326" y2="22"/>
+              <line x1="334" y1="58" x2="344" y2="58"/>
+              <line x1="318" y1="86" x2="326" y2="94"/>
+              <line x1="262" y1="30" x2="254" y2="22"/>
+              <line x1="246" y1="58" x2="236" y2="58"/>
+            </g>
+            <!-- ground -->
+            <rect y="300" width="360" height="120" fill="url(#ground)"/>
+            <!-- stems -->
+            <g stroke="#6b8c1a" stroke-width="4" stroke-linecap="round">
+              <line x1="30"  y1="420" x2="30"  y2="200"/>
+              <line x1="68"  y1="420" x2="72"  y2="195"/>
+              <line x1="108" y1="420" x2="104" y2="208"/>
+              <line x1="148" y1="420" x2="150" y2="192"/>
+              <line x1="188" y1="420" x2="186" y2="202"/>
+              <line x1="228" y1="420" x2="230" y2="196"/>
+              <line x1="268" y1="420" x2="264" y2="204"/>
+              <line x1="310" y1="420" x2="312" y2="198"/>
+              <line x1="348" y1="420" x2="345" y2="208"/>
+              <!-- second row, slightly shorter -->
+              <line x1="50"  y1="420" x2="48"  y2="230"/>
+              <line x1="90"  y1="420" x2="92"  y2="224"/>
+              <line x1="130" y1="420" x2="128" y2="228"/>
+              <line x1="170" y1="420" x2="172" y2="220"/>
+              <line x1="210" y1="420" x2="208" y2="226"/>
+              <line x1="250" y1="420" x2="252" y2="222"/>
+              <line x1="290" y1="420" x2="288" y2="230"/>
+              <line x1="330" y1="420" x2="332" y2="225"/>
+            </g>
+            <!-- flower clusters — first row -->
+            <g fill="#e8c94a">
+              <circle cx="30"  cy="195" r="11"/>
+              <circle cx="72"  cy="190" r="10"/>
+              <circle cx="104" cy="203" r="11"/>
+              <circle cx="150" cy="187" r="12"/>
+              <circle cx="186" cy="197" r="11"/>
+              <circle cx="230" cy="191" r="10"/>
+              <circle cx="264" cy="199" r="11"/>
+              <circle cx="312" cy="193" r="10"/>
+              <circle cx="345" cy="203" r="11"/>
+            </g>
+            <!-- flower centres -->
+            <g fill="#a87d0f">
+              <circle cx="30"  cy="195" r="4"/>
+              <circle cx="72"  cy="190" r="3"/>
+              <circle cx="104" cy="203" r="4"/>
+              <circle cx="150" cy="187" r="4"/>
+              <circle cx="186" cy="197" r="4"/>
+              <circle cx="230" cy="191" r="3"/>
+              <circle cx="264" cy="199" r="4"/>
+              <circle cx="312" cy="193" r="3"/>
+              <circle cx="345" cy="203" r="4"/>
+            </g>
+            <!-- second row flowers -->
+            <g fill="#f0d060">
+              <circle cx="48"  cy="225" r="9"/>
+              <circle cx="92"  cy="219" r="9"/>
+              <circle cx="128" cy="223" r="8"/>
+              <circle cx="172" cy="215" r="9"/>
+              <circle cx="208" cy="221" r="8"/>
+              <circle cx="252" cy="217" r="9"/>
+              <circle cx="288" cy="225" r="8"/>
+              <circle cx="332" cy="220" r="9"/>
+            </g>
+            <g fill="#c89010">
+              <circle cx="48"  cy="225" r="3"/>
+              <circle cx="92"  cy="219" r="3"/>
+              <circle cx="128" cy="223" r="3"/>
+              <circle cx="172" cy="215" r="3"/>
+              <circle cx="208" cy="221" r="3"/>
+              <circle cx="252" cy="217" r="3"/>
+              <circle cx="288" cy="225" r="3"/>
+              <circle cx="332" cy="220" r="3"/>
+            </g>
+            <!-- oil bottle overlay, right side -->
+            <g transform="translate(240 180)">
+              <defs>
+                <linearGradient id="boil" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f0c040"/>
+                  <stop offset="1" stop-color="#c8960e"/>
+                </linearGradient>
+              </defs>
+              <rect x="28" y="2" width="20" height="10" rx="4" fill="#3e2a1a"/>
+              <path d="M28 12h20v8l14 10v90a7 7 0 0 1-7 7H21a7 7 0 0 1-7-7V30l14-10z"
+                    fill="#faf3e3" stroke="#a87d0f" stroke-width="2.5"/>
+              <path d="M19 38v74a5 5 0 0 0 5 5h28a5 5 0 0 0 5-5V38l-10-6H29z" fill="url(#boil)"/>
+              <rect x="14" y="50" width="48" height="38" rx="5" fill="#faf3e3" stroke="#a87d0f" stroke-width="1.5"/>
+              <text x="38" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="7" font-weight="700" fill="#3e2a1a">NARAI</text>
+              <text x="38" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="6" fill="#6b4a2c">SARSO</text>
+            </g>
+          </svg>
+        </div>
       </div>
     </section>
 
-    <!-- ============ WHY KACHI GHANI ============ -->
+    <!-- ============ QUICK LINKS STRIP ============ -->
+    <section class="strip">
+      <div class="container">
+        <div class="strip-links reveal">
+          <a href="product.html" class="strip-link">Our Products <span>500 ml · 1 L</span></a>
+          <span class="strip-divider" aria-hidden="true">·</span>
+          <a href="story.html" class="strip-link">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY NARAI ============ -->
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <h2>Why kachi ghani mustard oil?</h2>
-          <p>Slow. Wooden. Nothing added. Four small reasons it tastes like home.</p>
+          <p class="section-kicker">Why Narai Sarso mustard oil</p>
+          <h2>Do you really want oil in your kitchen that doesn't care about your health?<br><em>We know we don't.</em></h2>
         </div>
         <div class="grid">
           <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 120 120" role="img" aria-label="A wooden kachi ghani oil press">
-              <rect x="20" y="30" width="80" height="60" rx="8" fill="#6b4a2c"/>
-              <rect x="30" y="40" width="60" height="40" rx="4" fill="#8a5a2a"/>
-              <rect x="54" y="10" width="12" height="30" fill="#3e2a1a"/>
-              <circle cx="60" cy="88" r="7" fill="#d4a017"/>
-              <rect x="44" y="96" width="32" height="10" rx="3" fill="#d4a017"/>
-              <path d="M60 96c-3 8-6 12-6 16a6 6 0 0 0 12 0c0-4-3-8-6-16z" fill="#a87d0f"/>
-            </svg>
-            <h3>Pressed slowly</h3>
-            <p>Wooden ghani, low heat. The seeds give up their oil gently, so the pungency and the goodness stay in.</p>
+            <div class="card-icon-wrap">
+              <svg class="card-icon" viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36" fill="#faf3e3" stroke="#d4a017" stroke-width="3"/>
+                <path d="M28 52V30l12-10 12 10v22H44v-12h-8v12z" fill="#6b4a2c"/>
+              </svg>
+            </div>
+            <h3>Made the old way</h3>
+            <p>No industrial heat, no shortcuts. The ghani turns slowly, the seeds give up their oil gently — the pungency and the goodness stay in.</p>
           </article>
           <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 120 120" role="img" aria-label="A drop of golden mustard oil">
-              <path d="M60 14c-18 22-28 38-28 54a28 28 0 0 0 56 0c0-16-10-32-28-54z" fill="#d4a017"/>
-              <path d="M60 34c-10 14-16 24-16 34a16 16 0 0 0 32 0c0-10-6-20-16-34z" fill="#f0c040"/>
-              <circle cx="52" cy="72" r="5" fill="#faf3e3" opacity=".7"/>
-            </svg>
-            <h3>One ingredient</h3>
-            <p>Mustard seeds. That's the whole list. No blending, no shortcuts, no quiet mixing with other oils.</p>
+            <div class="card-icon-wrap">
+              <svg class="card-icon" viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36" fill="#faf3e3" stroke="#d4a017" stroke-width="3"/>
+                <path d="M40 18c-9 11-14 19-14 26a14 14 0 0 0 28 0c0-7-5-15-14-26z" fill="#d4a017"/>
+                <circle cx="35" cy="44" r="3" fill="#faf3e3" opacity=".7"/>
+              </svg>
+            </div>
+            <h3>How it smells matters</h3>
+            <p>That sharp, alive smell when the oil hits the pan — that's what tells you it's real. City brands lost it. Ours hasn't.</p>
           </article>
           <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 120 120" role="img" aria-label="An Indian kitchen tadka pan">
-              <path d="M20 50h70a35 35 0 0 1-70 0z" fill="#3e2a1a"/>
-              <rect x="88" y="44" width="6" height="14" rx="3" fill="#3e2a1a"/>
-              <circle cx="45" cy="52" r="6" fill="#d4a017"/>
-              <circle cx="63" cy="54" r="5" fill="#a87d0f"/>
-              <path d="M50 30c8 8 8 8 0 16" stroke="#8a5a2a" stroke-width="3" fill="none" opacity=".6"/>
-              <path d="M62 24c10 10 10 10 0 22" stroke="#8a5a2a" stroke-width="3" fill="none" opacity=".4"/>
-            </svg>
-            <h3>Made for tadka</h3>
-            <p>That sharp, nutty smell when the seeds hit hot oil. Sarson ka saag, aloo, bhindi. It belongs there.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 120 120" role="img" aria-label="A shield with a mustard flower">
-              <path d="M60 12l36 14v28c0 26-16 42-36 54-20-12-36-28-36-54V26z" fill="#a87d0f"/>
-              <path d="M60 24l26 10v20c0 19-11 31-26 41-15-10-26-22-26-41V34z" fill="#d4a017"/>
-              <circle cx="60" cy="58" r="9" fill="#faf3e3"/>
-              <g stroke="#3e2a1a" stroke-width="2">
-                <path d="M60 40v10"/><path d="M48 46l4 8"/><path d="M72 46l-4 8"/>
-              </g>
-            </svg>
-            <h3>Checked every batch</h3>
-            <p>Purity tested before every lot leaves us. If a batch fails, it never gets a bottle.</p>
+            <div class="card-icon-wrap">
+              <svg class="card-icon" viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36" fill="#faf3e3" stroke="#d4a017" stroke-width="3"/>
+                <path d="M28 56c0-10 5-18 12-22 7 4 12 12 12 22" stroke="#6b4a2c" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="40" cy="29" r="6" fill="#a87d0f"/>
+                <path d="M34 42l-8 4M46 42l8 4" stroke="#6b4a2c" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>For every age in your family</h3>
+            <p>Good quality mustard oil matters differently at each stage of life:</p>
+            <ul class="why-list">
+              <li><strong>Children</strong> — supports brain development and bone strength in growing years.</li>
+              <li><strong>Adults</strong> — a heart-healthy fat with omega-3s; aids digestion and keeps immunity strong.</li>
+              <li><strong>Elders</strong> — anti-inflammatory properties ease joint pain; nourishes skin and scalp the way it always has.</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ QUALITY / PURITY ============ -->
+    <!-- ============ POEM ============ -->
+    <section class="section section--poem">
+      <div class="container">
+        <div class="poem-wrap reveal">
+          <svg class="poem-icon" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" fill="#d4a017" opacity=".18"/>
+            <path d="M24 10c-6 7-10 14-10 20a10 10 0 0 0 20 0c0-6-4-13-10-20z" fill="#d4a017"/>
+            <circle cx="20" cy="30" r="3" fill="#faf3e3" opacity=".7"/>
+          </svg>
+          <blockquote class="poem">
+            <p>A seed goes in the ground in winter's cold,</p>
+            <p>and rises gold — a flower that the whole field knows.</p>
+            <p>The flower fades, the seed returns, complete.</p>
+            <p>We press it slow, and pour it out for you.</p>
+            <p>This is not just oil.</p>
+            <p>This is the field, still alive, inside the bottle.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT'S MADE ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">The process</p>
+          <h2>From the field to your kitchen</h2>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <span class="step-num">1</span>
+            <h3>Seeds from fields we know</h3>
+            <p>The mustard grows in Naraingarh, Haryana — the same land the family has farmed for generations. We know where every seed comes from.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">2</span>
+            <h3>Pressed slow, pressed once</h3>
+            <p>The ghani turns at its own pace. No industrial heat, no rushing. One pressing, nothing added, nothing taken away.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">3</span>
+            <h3>Bottled the same day</h3>
+            <p>Pressed in the morning, capped by hand, dated on the label. Every batch is tested before it leaves us.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MULTIFACETED USE ============ -->
     <section class="section section--alt">
       <div class="container">
         <div class="section-head reveal">
-          <h2>Purity, proven every day</h2>
-          <p>Three checks between the field and your kitchen.</p>
+          <p class="section-kicker">More than a cooking oil</p>
+          <h2>A virgin oil — for your kitchen and your body</h2>
         </div>
         <div class="grid">
           <article class="card reveal">
-            <h3>From seed we know</h3>
-            <p>We buy mustard from the same farms around <strong>Rewari, Haryana</strong> year after year. <!-- PLACEHOLDER: real sourcing region --> Seeds arrive, get cleaned, and get pressed within days.</p>
+            <h3>Cook with it</h3>
+            <p>Tadka, frying, marinating — it handles heat well and brings a depth that refined oil never can.</p>
           </article>
           <article class="card reveal">
-            <h3>Lab-tested lots</h3>
-            <p>Every pressing is tested for purity and free fatty acids. <!-- PLACEHOLDER: lab name / FSSAI license number --> The report travels with the batch.</p>
+            <h3>Massage with it</h3>
+            <p>The traditional winter body oil. Warm it slightly, work it into skin or scalp. It has done this for centuries.</p>
           </article>
           <article class="card reveal">
-            <h3>Sealed at the press</h3>
-            <p>Bottled the same day it is pressed, capped by hand, and dated. What you open is what we made.</p>
+            <h3>Preserve with it</h3>
+            <p>The base for every real achaar. Its natural pungency keeps pickles bright through the whole year.</p>
           </article>
+        </div>
+        <p class="checked-note reveal">✓ Every batch tested for purity before it gets a bottle.</p>
+      </div>
+    </section>
+
+    <!-- ============ FIELD MEDIA PLACEHOLDER ============ -->
+    <section class="section section--fields">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">From the fields</p>
+          <h2>Pictures and videos from Naraingarh</h2>
+        </div>
+        <div class="media-grid reveal">
+          <!-- PLACEHOLDER: replace each .media-slot with real <img> or <video> tags -->
+          <div class="media-slot"><span>Field photo 1</span></div>
+          <div class="media-slot"><span>Field photo 2</span></div>
+          <div class="media-slot"><span>Field video</span></div>
+          <div class="media-slot"><span>Field photo 3</span></div>
         </div>
       </div>
     </section>
 
-    <!-- ============ BRAND STRIP ============ -->
-    <section class="brand-strip">
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section">
       <div class="container">
-        <ul class="brand-strip__list reveal">
-          <li><strong>Family-run</strong> · since 1987</li>
-          <li><strong>Kachi ghani</strong> · wooden press</li>
-          <li><strong>One ingredient</strong> · mustard seed</li>
-          <li><strong>Bottled same day</strong> · dated lots</li>
-        </ul>
+        <div class="section-head reveal">
+          <p class="section-kicker">What people say</p>
+          <h2>Testimonials</h2>
+          <p class="section-note"><!-- PLACEHOLDER: get testimonials from Laila Paapi customers --></p>
+        </div>
+        <div class="grid testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <!-- PLACEHOLDER: real testimonial -->
+            <p>"This is the mustard oil I grew up with. I had forgotten what it was supposed to smell like."</p>
+            <cite>— Customer name, City</cite>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <!-- PLACEHOLDER: real testimonial -->
+            <p>"My mother cried the first time she opened a bottle. Said it smelled like home."</p>
+            <cite>— Customer name, City</cite>
+          </blockquote>
+        </div>
       </div>
     </section>
 
-    <!-- ============ FOOTER CTA ============ -->
+    <!-- ============ TEAM TEASER ============ -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Meet the people behind it</h2>
+          <p><a href="team.html" class="btn btn--ghost">Meet the team</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT CTA ============ -->
     <section class="section cta">
       <div class="container">
         <div class="section-head reveal">
-          <h2>Taste the difference</h2>
-          <p>One bottle of Narai Sarso, and your kitchen will know.</p>
-          <p>
-            <a class="btn btn--primary" href="product.html">View our oil</a>
-            <a class="btn btn--ghost" href="contact.html">Talk to us</a>
-          </p>
+          <h2>Get in touch</h2>
+          <p>Questions about an order, or just want to know more? We reply fast.</p>
+          <a class="btn btn--primary" href="contact.html">Contact us</a>
         </div>
       </div>
     </section>
@@ -189,8 +371,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3>Narai Sarso <small lang="hi">नराई सरसों</small></h3>
-          <p>Pure kachi ghani mustard oil,<br>honest and earthy.</p>
+          <h3>Narai Sarso</h3>
+          <p>Pure mustard oil,<br>made the old way.</p>
         </div>
         <div>
           <h3>Explore</h3>
@@ -204,7 +386,8 @@
         </div>
         <div>
           <h3>Contact</h3>
-          <p>Placeholder address line.<br>Placeholder phone.</p>
+          <p><!-- PLACEHOLDER: phone --><br>
+             <a href="contact.html">Message us on WhatsApp</a></p>
         </div>
       </div>
       <p class="footer-bottom">&copy; 2026 Narai Sarso. All rights reserved.</p>
