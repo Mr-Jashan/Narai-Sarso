@@ -1,96 +1,56 @@
-/* story.css — story.html */
+﻿/* story.css — Our Story page specific styles */
 
-.page-kicker {
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  color: var(--c-brown);
-  margin: 0 0 var(--sp-2);
-}
-
-.page-lede { font-size: 1.15rem; }
-
-.story-art {
-  display: block;
+.story-text {
+  max-width: 46rem;
   margin: 0 auto;
-  max-width: 30rem;
 }
 
-.story-text { max-width: 46ch; }
+.story-text h2 { margin-top: 1.5rem; }
+.story-text h2:first-child { margin-top: 0; }
 
-/* pull-quote */
-.pullquote { background: var(--c-cream-soft); }
+.page-lede {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  color: var(--c-brown);
+  font-style: italic;
+}
+
+/* Pull quote */
+.pullquote {
+  background: var(--c-brown-dark);
+  color: var(--c-cream);
+}
 
 .pullquote blockquote {
+  max-width: 42rem;
   margin: 0 auto;
-  max-width: 34ch;
   text-align: center;
-  font-family: var(--font-display);
-  font-size: clamp(1.3rem, 4vw, 1.7rem);
-  line-height: 1.35;
-  color: var(--c-brown-dark);
-}
-
-.pullquote cite {
-  display: block;
-  margin-top: var(--sp-4);
-  font-family: var(--font-body);
-  font-size: 1rem;
-  font-style: normal;
-  color: var(--c-brown);
-}
-
-/* timeline */
-.timeline {
-  list-style: none;
-  margin: 0;
+  border: none;
   padding: 0;
-  position: relative;
-  max-width: 38rem;
 }
 
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 0.4rem;
-  top: 0.5rem;
-  bottom: 0.5rem;
-  width: 3px;
-  background: var(--c-mustard);
-  border-radius: 3px;
+.pullquote blockquote p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  line-height: 1.65;
+  color: var(--c-cream);
+  margin-bottom: .6rem;
 }
 
-.timeline li {
-  position: relative;
-  padding: 0 0 var(--sp-6) var(--sp-6);
+.pullquote blockquote cite {
+  font-size: .9rem;
+  color: var(--c-mustard);
 }
 
-.timeline li:last-child { padding-bottom: 0; }
-
-.timeline li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.35rem;
-  width: 0.9rem;
-  height: 0.9rem;
-  border-radius: 50%;
-  background: var(--c-mustard-deep);
-  border: 3px solid var(--c-cream);
-  box-shadow: 0 0 0 2px var(--c-mustard-deep);
-}
-
-.timeline__year {
-  display: inline-block;
-  font-weight: 700;
-  color: var(--c-mustard-deep);
-  margin-bottom: var(--sp-1);
-}
-
-.timeline h3 { margin: 0 0 var(--sp-2); }
-
-.timeline p { margin: 0; }
-
-@media (min-width: 48rem) {
-  .timeline { margin-inline: auto; }
-  .timeline li { padding-left: var(--sp-7); }
+/* Video placeholder */
+.video-placeholder {
+  background: var(--c-cream-soft);
+  border: 2px dashed var(--c-mustard);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: var(--c-brown);
+  opacity: .7;
+  margin: 0 auto;
+  max-width: 36rem;
 }
