@@ -1,4 +1,4 @@
-/* Narai Sarso — nav.js
+﻿/* Narai Sarso â€” nav.js
    Shared header + footer. Pages that already contain .site-header /
    .site-footer markup (the skeletons do) get it wired up; pages without
    it get it injected. Also: mobile hamburger, aria-current marking, and
@@ -42,7 +42,7 @@
     header.className = "site-header";
     header.innerHTML =
       '<div class="container nav-inner">' +
-      '<a class="site-logo" href="index.html" aria-label="Narai Sarso — home">' +
+      '<a class="site-logo" href="index.html" aria-label="Narai Sarso â€” home">' +
       LOGO + "<span>Narai Sarso</span></a>" +
       '<button class="nav-toggle" type="button" aria-expanded="false" ' +
       'aria-controls="site-nav" aria-label="Toggle menu"><span></span></button>' +
@@ -114,4 +114,18 @@
     );
     items.forEach(function (el) { io.observe(el); });
   }
+  /* --- why-narai-list stagger --- */
+  var listItems = document.querySelectorAll(".why-narai-list li");
+  if (listItems.length && "IntersectionObserver" in window && !reduce) {
+    var listIO = new IntersectionObserver(function(entries) {
+      entries.forEach(function(en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); listIO.unobserve(en.target); }
+      });
+    }, { threshold: 0.1 });
+    listItems.forEach(function(el) { listIO.observe(el); });
+  } else {
+    listItems.forEach(function(el) { el.classList.add("in"); });
+  }
+
 })();
+

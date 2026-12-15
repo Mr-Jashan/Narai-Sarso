@@ -1,0 +1,57 @@
+﻿/* =================================================================
+   lightbox.css — click-to-expand for images and videos
+   Works alongside the main styles; no framework needed.
+   ================================================================= */
+
+/* Expandable media: cursor hint */
+.expandable { cursor: zoom-in; }
+
+/* Lightbox overlay */
+.lb-overlay {
+  display: none;
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(0,0,0,.88);
+  align-items: center; justify-content: center;
+  padding: 1rem;
+  cursor: zoom-out;
+}
+.lb-overlay.open { display: flex; }
+
+.lb-inner {
+  position: relative;
+  max-width: min(96vw, 1100px);
+  max-height: 92vh;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.lb-inner img,
+.lb-inner video {
+  max-width: 100%; max-height: 88vh;
+  border-radius: 10px;
+  box-shadow: 0 8px 48px rgba(0,0,0,.7);
+  object-fit: contain;
+  display: block;
+  cursor: default;
+}
+
+.lb-close {
+  position: absolute; top: -2.5rem; right: 0;
+  background: none; border: none;
+  color: #fff; font-size: 2rem; line-height: 1;
+  cursor: pointer; padding: .2rem .5rem;
+  opacity: .8;
+}
+.lb-close:hover { opacity: 1; }
+
+/* Mobile: images in a grid must not be tiny */
+@media (max-width: 47.9rem) {
+  .media-grid { grid-template-columns: 1fr 1fr !important; }
+  .media-item { aspect-ratio: 1 / 1; }
+  .media-grid .media-item:first-child { grid-column: span 2; aspect-ratio: 16/9; }
+
+  .founder-fields { grid-template-columns: 1fr !important; }
+  .founder-fields img { aspect-ratio: 4/3; width: 100%; }
+
+  .seed-imgs { grid-template-columns: 1fr 1fr; }
+  .seed-imgs img { aspect-ratio: 4/3; }
+}

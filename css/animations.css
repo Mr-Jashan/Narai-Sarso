@@ -1,0 +1,253 @@
+﻿/* =================================================================
+   animations.css — smooth, purposeful motion for Narai Sarson
+   All animations respect prefers-reduced-motion.
+   ================================================================= */
+
+/* ---- Page-load float-in (hero text stagger) ------------------------ */
+@keyframes floatIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.float-in {
+  animation: floatIn 0.65s ease-out both;
+  animation-delay: var(--delay, 0s);
+}
+
+/* ---- Scroll reveal (enhanced — slight scale + fade) ---------------- */
+/* The existing .reveal/.in system uses translateY; we keep it but add scale */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px) scale(.98);
+  transition: opacity .6s ease-out, transform .6s ease-out;
+  transition-delay: var(--delay, 0s);
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ---- Button pop on hover ------------------------------------------ */
+@keyframes popIn {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.btn-pop:hover {
+  animation: popIn 0.25s ease-out;
+}
+
+/* ---- Benefit icon gentle pulse ------------------------------------ */
+@keyframes gentlePulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.12); }
+}
+
+.pulse-icon {
+  animation: gentlePulse 3s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  display: inline-block;
+}
+
+/* ---- Section kicker slide-in -------------------------------------- */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-14px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.section-kicker {
+  animation: slideInLeft 0.5s ease-out both;
+}
+
+/* ---- Card lift on hover ------------------------------------------- */
+.card {
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+/* ---- Nav link underline slide ------------------------------------ */
+.site-nav a {
+  position: relative;
+  overflow: hidden;
+}
+.site-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: var(--sp-3);
+  width: 0; height: 2px;
+  background: var(--c-mustard);
+  transition: width .22s ease;
+  border-radius: 2px;
+}
+.site-nav a:hover::after,
+.site-nav a[aria-current="page"]::after {
+  width: calc(100% - 2 * var(--sp-3));
+}
+
+/* ---- Testimonial card subtle appear ------------------------------- */
+.testimonial-card {
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+.testimonial-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+/* ---- Image expandable hover glow ---------------------------------- */
+.expandable {
+  transition: filter .25s ease, transform .25s ease;
+}
+.expandable:hover {
+  filter: brightness(1.06);
+  transform: scale(1.015);
+}
+.media-item { overflow: hidden; }
+
+/* ---- Lightbox open/close fade ------------------------------------ */
+.lb-overlay {
+  transition: opacity .22s ease;
+}
+.lb-overlay.open {
+  animation: lbFadeIn .22s ease both;
+}
+@keyframes lbFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ---- Strip link hover glow --------------------------------------- */
+.strip-link {
+  transition: color .18s, letter-spacing .18s;
+}
+.strip-link:hover {
+  letter-spacing: .01em;
+}
+
+/* ---- Benefit grid stagger (applied via CSS nth-child) ------------- */
+.benefits-grid .benefit-item:nth-child(1) { --delay: .05s; }
+.benefits-grid .benefit-item:nth-child(2) { --delay: .15s; }
+.benefits-grid .benefit-item:nth-child(3) { --delay: .25s; }
+.benefits-grid .benefit-item:nth-child(4) { --delay: .35s; }
+
+/* ---- Why list item stagger --------------------------------------- */
+.why-narai-list li {
+  opacity: 0;
+  transform: translateX(-12px);
+  transition: opacity .5s ease-out, transform .5s ease-out;
+}
+.why-narai-list li.in {
+  opacity: 1;
+  transform: translateX(0);
+}
+.why-narai-list li:nth-child(1) { transition-delay: .05s; }
+.why-narai-list li:nth-child(2) { transition-delay: .15s; }
+.why-narai-list li:nth-child(3) { transition-delay: .25s; }
+.why-narai-list li:nth-child(4) { transition-delay: .35s; }
+
+/* ---- Respect reduced-motion ------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .float-in, .reveal, .btn-pop,
+  .pulse-icon, .section-kicker,
+  .card, .testimonial-card,
+  .expandable, .lb-overlay,
+  .strip-link, .why-narai-list li {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ---- Hero art shimmer (SVG illustration glow sweep) -------------- */
+@keyframes shimmer {
+  0%   { opacity: 0; transform: translateX(-100%) skewX(-18deg); }
+  60%  { opacity: .18; }
+  100% { opacity: 0; transform: translateX(200%) skewX(-18deg); }
+}
+.hero-art::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent 30%, rgba(249,232,122,.35) 50%, transparent 70%);
+  pointer-events: none;
+  animation: shimmer 3.8s ease-in-out infinite;
+  animation-delay: 1.2s;
+  border-radius: var(--radius-lg);
+}
+.hero-art { position: relative; overflow: hidden; }
+
+/* ---- Farm visit image gentle zoom on scroll ---------------------- */
+.farm-visit-img img {
+  transition: transform 1.2s cubic-bezier(.25,.46,.45,.94);
+}
+.farm-visit-img:hover img {
+  transform: scale(1.04);
+}
+
+/* ---- Why list — left border grow on reveal ----------------------- */
+.why-narai-list li {
+  border-left: 3px solid transparent;
+  transition: opacity .5s ease-out, transform .5s ease-out, border-color .4s ease;
+  padding-left: 1.6rem;
+}
+.why-narai-list li.in {
+  border-left-color: var(--c-mustard);
+}
+
+/* ---- Benefit icon shimmer ring ----------------------------------- */
+@keyframes ringPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(217,165,20,.5); }
+  70%  { box-shadow: 0 0 0 10px rgba(217,165,20,0); }
+  100% { box-shadow: 0 0 0 0 rgba(217,165,20,0); }
+}
+.benefit-icon {
+  animation: gentlePulse 3s ease-in-out infinite, ringPulse 3s ease-in-out infinite;
+  animation-delay: var(--delay, 0s), var(--delay, 0s);
+}
+
+/* ---- Testimonial quote mark --------------------------------------- */
+.testimonial-card::before {
+  content: '\201C';
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--c-mustard);
+  opacity: .25;
+  position: absolute;
+  top: .2rem; left: .8rem;
+  line-height: 1;
+  pointer-events: none;
+}
+.testimonial-card { position: relative; }
+
+/* ---- Section entrance: heading grows up from baseline ------------ */
+.section-head h2 {
+  display: inline-block;
+  transform-origin: bottom center;
+}
+.section-head.in h2 {
+  animation: headGrow .55s cubic-bezier(.34,1.56,.64,1) both;
+}
+@keyframes headGrow {
+  from { opacity: 0; transform: scaleY(.85) translateY(8px); }
+  to   { opacity: 1; transform: scaleY(1) translateY(0); }
+}
+
+/* ---- Reduced-motion additions ------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .hero-art::after,
+  .farm-visit-img img,
+  .benefit-icon,
+  .why-narai-list li,
+  .testimonial-card,
+  .section-head h2 {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    border-left-color: var(--c-mustard) !important;
+    box-shadow: none !important;
+  }
+}

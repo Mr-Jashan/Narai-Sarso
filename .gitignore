@@ -1,0 +1,11 @@
+﻿# Large originals — use the (1) compressed versions instead
+assets/videos/farm-view.mp4
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
