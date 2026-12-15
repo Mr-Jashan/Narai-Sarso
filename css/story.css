@@ -1,56 +1,35 @@
-﻿/* story.css — Our Story page specific styles */
+﻿/* story.css */
+.story-hero { background: var(--c-forest); color: var(--c-ivory); }
+.story-hero h1 { color: var(--c-ivory); }
+.story-hero .section-kicker { color: var(--c-mustard); }
+.page-lede { font-size: clamp(1rem,2.5vw,1.2rem); color: var(--c-ivory-soft); font-style: italic; }
 
-.story-text {
-  max-width: 46rem;
-  margin: 0 auto;
-}
-
+.story-text { max-width: 48rem; margin: 0 auto; }
 .story-text h2 { margin-top: 1.5rem; }
 .story-text h2:first-child { margin-top: 0; }
 
-.page-lede {
-  font-size: clamp(1rem, 2.5vw, 1.2rem);
-  color: var(--c-brown);
-  font-style: italic;
-}
+.story-img { border-radius: var(--radius-lg); overflow: hidden; }
+.story-img img { width: 100%; aspect-ratio: 16/7; object-fit: cover; }
 
-/* Pull quote */
-.pullquote {
-  background: var(--c-brown-dark);
-  color: var(--c-cream);
-}
+.section--img-break { padding-top: 0; padding-bottom: 0; }
 
+.story-video {
+  max-width: 50rem; margin: 0 auto;
+  border-radius: var(--radius-lg); overflow: hidden;
+  background: var(--c-forest-dark);
+}
+.story-video video { width: 100%; max-height: 400px; display: block; }
+
+.values-grid { max-width: 48rem; margin: 0 auto; }
+
+/* Pull quote shared */
+.pullquote { background: var(--c-forest-dark); color: var(--c-ivory); }
 .pullquote blockquote {
-  max-width: 42rem;
-  margin: 0 auto;
-  text-align: center;
-  border: none;
-  padding: 0;
+  max-width: 42rem; margin: 0 auto; text-align: center;
+  border: none; padding: 0;
 }
-
 .pullquote blockquote p {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: clamp(1.1rem, 3vw, 1.5rem);
-  line-height: 1.65;
-  color: var(--c-cream);
-  margin-bottom: .6rem;
-}
-
-.pullquote blockquote cite {
-  font-size: .9rem;
-  color: var(--c-mustard);
-}
-
-/* Video placeholder */
-.video-placeholder {
-  background: var(--c-cream-soft);
-  border: 2px dashed var(--c-mustard);
-  border-radius: var(--radius);
-  padding: 3rem 2rem;
-  text-align: center;
-  color: var(--c-brown);
-  opacity: .7;
-  margin: 0 auto;
-  max-width: 36rem;
+  font-family: var(--font-display); font-style: italic;
+  font-size: clamp(1.1rem,3vw,1.5rem); line-height: 1.65;
+  color: var(--c-ivory); margin-bottom: .6rem;
 }
