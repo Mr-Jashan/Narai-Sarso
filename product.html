@@ -46,68 +46,72 @@
         <div class="section-head reveal">
           <p class="section-kicker">Pure mustard oil from Naraingarh</p>
           <h1>Our Products</h1>
-          <p>We press two varieties — Black Sarson and Yellow Sarson — each in 500 ml and 1 L.</p>
+          <p>We press two varieties &#8212; Black Sarson and Yellow Sarson &#8212; each in 500 ml and 1 L.</p>
         </div>
       </div>
     </section>
 
-    <!-- BLACK SARSON PRODUCT — bottle image beside product info -->
+    <!-- YELLOW SARSON PRODUCT — Yellow first as requested -->
     <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="section-kicker">Black Sarson</p>
-          <h2>Narai Mustard Gold — Black Sarson Oil</h2>
-          <p>The classic Indian mustard. Rich golden-amber colour, strong aroma, natural pungency — ideal for everyday cooking, tadkas and deep frying.</p>
-        </div>
-        <div class="product-grid">
-          <div class="product-img reveal">
-            <img class="expandable" src="assets/images/black-sarson-bottle.png"
-                 alt="Narai Sarson Black Sarson oil bottle — click to expand"
-                 width="600" height="800" loading="lazy">
-          </div>
-          <div class="product-info reveal">
-            <ul class="product-sizes">
-              <li>
-                <strong>Narai Mustard Gold · 1 L</strong>
-                <span>Cold-pressed Black Sarson mustard oil</span>
-              </li>
-              <li>
-                <strong>Narai Mustard Gold · 500 ml</strong>
-                <span>Cold-pressed Black Sarson mustard oil</span>
-              </li>
-            </ul>
-            <a class="btn btn--primary" href="/contact">Enquire on WhatsApp</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- YELLOW SARSON PRODUCT — bottle image beside product info -->
-    <section class="section section--alt">
       <div class="container">
         <div class="section-head reveal">
           <p class="section-kicker">Yellow Sarson</p>
           <h2>Narai Mustard Gold — Yellow Sarson Oil</h2>
           <p>Plump, yellow, higher oil content, milder in taste and aroma — often found in salad dressings, dips and pickles.</p>
         </div>
+        <div class="product-grid">
+          <div class="product-img reveal" id="yellow-img">
+            <div class="product-img-wrap">
+              <div class="product-img-track" id="yellow-track">
+                <img class="expandable" src="assets/images/yellow-sarson-bottle.png"
+                     alt="Narai Mustard Gold Yellow Sarson oil" loading="lazy">
+              </div>
+              <button class="carousel-btn carousel-btn--prev" data-track="yellow-track" aria-label="Previous">&#8249;</button>
+              <button class="carousel-btn carousel-btn--next" data-track="yellow-track" aria-label="Next">&#8250;</button>
+              <div class="carousel-dots" id="yellow-dots"></div>
+            </div>
+          </div>
+          <div class="product-info reveal">
+            <div class="size-toggle">
+              <button class="size-btn active" data-target="yellow-img" data-img="assets/images/yellow-sarson-bottle.png">1 L</button>
+              <button class="size-btn" data-target="yellow-img" data-img="assets/images/yellow-sarson-bottle.png">500 ml</button>
+            </div>
+            <p class="product-name" id="yellow-name">Narai Mustard Gold · 1 L</p>
+            <p class="product-desc">Cold-pressed Yellow Sarson mustard oil</p>
+            <a class="btn btn--primary btn-pop" href="https://wa.me/918279171751?text=Hi!%20I'd%20like%20to%20enquire%20about%20Narai%20Sarson%20mustard%20oil." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLACK SARSON PRODUCT -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Black Sarson</p>
+          <h2>Narai Mustard Gold — Black Sarson Oil</h2>
+          <p>The classic Indian mustard. Rich golden-amber colour, strong aroma, natural pungency — ideal for everyday cooking, tadkas and deep frying.</p>
+        </div>
         <div class="product-grid product-grid--reverse">
           <div class="product-info reveal">
-            <ul class="product-sizes">
-              <li>
-                <strong>Narai Mustard Gold · 1 L</strong>
-                <span>Cold-pressed Yellow Sarson mustard oil</span>
-              </li>
-              <li>
-                <strong>Narai Mustard Gold · 500 ml</strong>
-                <span>Cold-pressed Yellow Sarson mustard oil</span>
-              </li>
-            </ul>
-            <a class="btn btn--primary" href="/contact">Enquire on WhatsApp</a>
+            <div class="size-toggle">
+              <button class="size-btn active" data-target="black-img" data-img="assets/images/black-sarson-bottle.png">1 L</button>
+              <button class="size-btn" data-target="black-img" data-img="assets/images/black-sarson-bottle.png">500 ml</button>
+            </div>
+            <p class="product-name" id="black-name">Narai Mustard Gold · 1 L</p>
+            <p class="product-desc">Cold-pressed Black Sarson mustard oil</p>
+            <a class="btn btn--primary btn-pop" href="https://wa.me/918279171751?text=Hi!%20I'd%20like%20to%20enquire%20about%20Narai%20Sarson%20mustard%20oil." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
           </div>
-          <div class="product-img reveal">
-            <img class="expandable" src="assets/images/yellow-sarson-bottle.png"
-                 alt="Narai Sarson Yellow Sarson oil bottle — click to expand"
-                 width="600" height="800" loading="lazy">
+          <div class="product-img reveal" id="black-img">
+            <div class="product-img-wrap">
+              <div class="product-img-track" id="black-track">
+                <img class="expandable" src="assets/images/black-sarson-bottle.png"
+                     alt="Narai Mustard Gold Black Sarson oil" loading="lazy">
+              </div>
+              <button class="carousel-btn carousel-btn--prev" data-track="black-track" aria-label="Previous">&#8249;</button>
+              <button class="carousel-btn carousel-btn--next" data-track="black-track" aria-label="Next">&#8250;</button>
+              <div class="carousel-dots" id="black-dots"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -231,7 +235,12 @@
             <p>"This is the mustard oil I grew up with. I had forgotten what it was supposed to taste like."</p>
             <cite>Parul Sharma · Physics Lecturer · Loyal customer from Ambala</cite>
           </blockquote>
-        </div>
+        
+          <blockquote class="testimonial-card reveal">
+            <p>"Hello...my name is Anjana. I've been using this homegrown mustard oil since even before Monika launched her brand. Once I switched from regular store-bought mustard oil to her homegrown mustard oil, the difference hits me immediately in clarity, aroma, and taste. Unlike other market oils, its rich golden clarity and sharp, natural aroma prove it's 100% pure and unrefined. Cooking with it completely transformed my everyday meal, bringing back that authentic, soulful flavour I have been missing for years."</p>
+            <cite>Anjana Vaid &middot; PGT Physical Education</cite>
+          </blockquote>
+</div>
       </div>
     </section>
 
@@ -241,7 +250,7 @@
         <div class="section-head reveal">
           <h2>Get yours</h2>
           <p>Message us on WhatsApp and we'll sort the rest.</p>
-          <a class="btn btn--primary" href="/contact">Enquire on WhatsApp</a>
+          <a class="btn btn--ghost btn-pop" href="https://wa.me/918279171751?text=Hi!%20I'd%20like%20to%20enquire%20about%20Narai%20Sarson%20mustard%20oil." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
         </div>
       </div>
     </section>
@@ -274,6 +283,74 @@
 
   <script src="js/nav.js" defer></script>
   <script src="js/lightbox.js" defer></script>
+  <script>
+    (function(){
+      document.querySelectorAll('.size-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var target = btn.dataset.target;
+          var imgSrc = btn.dataset.img;
+          var nameEl = document.getElementById(target.replace('-img','-name'));
+          // Update active state
+          btn.closest('.size-toggle').querySelectorAll('.size-btn').forEach(function(b){ b.classList.remove('active'); });
+          btn.classList.add('active');
+          // Update image (same image for both sizes for now)
+          var imgEl = document.getElementById(target);
+          if(imgEl){ var img = imgEl.querySelector('img'); if(img){ img.src = imgSrc; } }
+          // Update displayed name
+          if(nameEl){ nameEl.textContent = 'Narai Mustard Gold \xB7 ' + btn.textContent.trim(); }
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function(){
+      // Carousel logic - supports multiple images per product
+      function initCarousel(trackId, dotsId) {
+        var track = document.getElementById(trackId);
+        var dotsWrap = document.getElementById(dotsId);
+        if (!track) return;
+        var imgs = track.querySelectorAll('img');
+        var current = 0;
+
+        // Build dots
+        imgs.forEach(function(_, i) {
+          var dot = document.createElement('button');
+          dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+          dot.setAttribute('aria-label', 'Image ' + (i+1));
+          dot.addEventListener('click', function() { go(i); });
+          dotsWrap.appendChild(dot);
+        });
+
+        function go(n) {
+          current = (n + imgs.length) % imgs.length;
+          track.style.transform = 'translateX(-' + (current * 100) + '%)';
+          dotsWrap.querySelectorAll('.carousel-dot').forEach(function(d, i) {
+            d.classList.toggle('active', i === current);
+          });
+        }
+
+        // Wire prev/next buttons
+        var wrap = track.closest('.product-img-wrap');
+        if (wrap) {
+          wrap.querySelector('.carousel-btn--prev').addEventListener('click', function() { go(current - 1); });
+          wrap.querySelector('.carousel-btn--next').addEventListener('click', function() { go(current + 1); });
+        }
+
+        // Hide arrows when only 1 image
+        if (imgs.length <= 1 && wrap) {
+          wrap.querySelectorAll('.carousel-btn').forEach(function(b){ b.style.display='none'; });
+          dotsWrap.style.display = 'none';
+        }
+
+        // Allow track to slide
+        track.style.transition = 'transform .35s ease';
+        track.style.willChange = 'transform';
+      }
+
+      initCarousel('yellow-track', 'yellow-dots');
+      initCarousel('black-track', 'black-dots');
+    })();
+  </script>
 </body>
 </html>
 

@@ -1,4 +1,4 @@
-﻿/* story.css */
+/* story.css */
 .story-hero { background: var(--c-forest); color: var(--c-ivory); }
 .story-hero h1 { color: var(--c-ivory); }
 .story-hero .section-kicker { color: var(--c-mustard); }
@@ -20,7 +20,13 @@
 }
 .story-video video { width: 100%; max-height: 400px; display: block; }
 
-.values-grid { max-width: 48rem; margin: 0 auto; }
+.values-grid { max-width: 72rem; margin: 0 auto; }
+@media (min-width: 44rem) {
+  .values-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: var(--sp-3) !important;
+  }
+}
 
 /* Pull quote shared */
 .pullquote { background: var(--c-forest-dark); color: var(--c-ivory); }
