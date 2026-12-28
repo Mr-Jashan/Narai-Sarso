@@ -74,8 +74,14 @@
 .seed-img img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
 .seed-text h3 { margin-top: 0; }
 
-/* Testimonials single */
-.testimonials-wrap { max-width: 42rem; margin: 0 auto; }
+/* Testimonials - 2 cards on tablet+ */
+.testimonials-wrap {
+  display: grid; gap: 1.2rem;
+  max-width: 56rem; margin: 0 auto;
+}
+@media (min-width: 44rem) {
+  .testimonials-wrap { grid-template-columns: 1fr 1fr; }
+}
 
 @media (max-width: 35rem) {
   .seed-card { grid-template-columns: 1fr; }
@@ -84,3 +90,84 @@
 
 /* Sun-dried card — no image, full width text */
 .seed-card--text-only { grid-template-columns: 1fr; }
+
+/* Size toggle buttons */
+.size-toggle {
+  display: flex; gap: .6rem; margin-bottom: .4rem;
+}
+.size-btn {
+  padding: .5rem 1.4rem;
+  border: 2px solid var(--c-mustard);
+  border-radius: 2rem;
+  background: transparent;
+  color: var(--c-forest);
+  font-family: var(--font-body);
+  font-size: .95rem; font-weight: 600;
+  cursor: pointer;
+  transition: background .18s, color .18s;
+}
+.size-btn:hover { background: var(--c-mustard); color: var(--c-forest); }
+.size-btn.active { background: var(--c-mustard); color: var(--c-forest); }
+
+/* Product name display */
+.product-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--c-forest); margin: 0 0 .2rem;
+}
+.product-desc { color: var(--c-earth); font-size: .95rem; margin: 0; }
+
+/* WhatsApp CTA button */
+.btn--wa {
+  display: inline-flex; align-items: center; gap: .55rem;
+  background: #25D366; color: #fff;
+  border: none; border-radius: 2rem;
+  padding: .7rem 1.5rem;
+  font-family: var(--font-body); font-size: 1rem; font-weight: 600;
+  text-decoration: none; cursor: pointer;
+  transition: background .18s, transform .12s;
+}
+.btn--wa:hover { background: #1ebe5d; transform: translateY(-1px); }
+.btn--wa svg { flex-shrink: 0; }
+
+/* Second testimonial - smaller font */
+.testimonial-card:nth-child(2) p { font-size: .88rem; line-height: 1.6; }
+
+/* Product image carousel */
+.product-img-wrap {
+  position: relative; max-width: 340px; margin: 0 auto;
+}
+.product-img-track {
+  display: flex; overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 2px 16px rgba(36,61,43,.12);
+}
+.product-img-track img {
+  flex: 0 0 100%; width: 100%; height: auto;
+  object-fit: cover;
+  image-rendering: -webkit-optimize-contrast;
+  transition: transform .3s ease;
+}
+.product-img-track img:hover { transform: scale(1.015); }
+.carousel-btn {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(255,245,223,.85); border: none; border-radius: 50%;
+  width: 36px; height: 36px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; color: var(--c-forest); font-weight: 700;
+  box-shadow: 0 1px 6px rgba(0,0,0,.18);
+  transition: background .15s;
+  z-index: 2;
+}
+.carousel-btn:hover { background: var(--c-mustard); color: var(--c-forest); }
+.carousel-btn--prev { left: .5rem; }
+.carousel-btn--next { right: .5rem; }
+.carousel-dots {
+  display: flex; justify-content: center; gap: .4rem; margin-top: .5rem;
+}
+.carousel-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--c-mustard); opacity: .3; cursor: pointer; border: none;
+  transition: opacity .2s;
+}
+.carousel-dot.active { opacity: 1; }
