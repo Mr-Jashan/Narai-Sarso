@@ -1,6 +1,6 @@
-/* ==========================================================================
-   Narai Sarson — shared design system
-   Palette: Forest #243D2B · Mustard #D9A514 · Ivory #FFF5DF · Earth #713D24
+ï»¿/* ==========================================================================
+   Narai Sarson â€” shared design system
+   Palette: Forest #243D2B Â· Mustard #D9A514 Â· Ivory #FFF5DF Â· Earth #713D24
    ========================================================================== */
 
 :root {
@@ -270,4 +270,11 @@ input:focus, textarea:focus { border-color: var(--c-mustard); outline: none; }
 .img-caption {
   font-size: .82rem; color: var(--c-earth); margin-top: .4rem;
   font-style: italic; text-align: center;
+}
+
+/* Official horizontal logo */
+.nav-logo-img {
+  height: 56px;
+  width: auto;
+  display: block;
 }
