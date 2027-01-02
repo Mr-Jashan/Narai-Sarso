@@ -231,13 +231,97 @@
   font-weight: 600; color: var(--c-forest);
 }
 
-/* Testimonials single card */
+/* Community reviews */
+.testimonial-section { background: var(--c-ivory); }
+.testimonial-heading h2 { color: var(--c-forest); }
+.testimonial-heading > p:last-child {
+  color: var(--c-earth); margin: .3rem 0 0;
+}
 .testimonials-wrap {
-  display: grid; gap: 1.2rem;
-  max-width: 56rem; margin: 0 auto;
+  display: grid;
+  gap: 1.2rem;
+  max-width: 68rem;
+  margin: 0 auto;
+}
+.community-review {
+  border: 1px solid rgba(36, 61, 43, .12);
+  border-left: 4px solid var(--c-mustard);
+  padding: 1.35rem;
+}
+.review-product {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: .35rem .7rem;
+  border-radius: 999px;
+  background: var(--c-ivory-soft);
+  color: var(--c-forest);
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  border: 1px solid rgba(36, 61, 43, .18);
+}
+.review-person {
+  display: grid;
+  grid-template-columns: 4.25rem 1fr;
+  align-items: center;
+  gap: .9rem;
+  margin-bottom: 1rem;
+}
+.review-avatar {
+  width: 4.25rem;
+  height: 4.25rem;
+  border-radius: 50%;
+  background: var(--c-forest);
+  color: var(--c-mustard);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  object-fit: cover;
+  object-position: center;
+}
+.review-avatar--kitty { object-position: center top; }
+.review-person h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--c-forest);
+}
+.review-person p {
+  margin: .15rem 0;
+  font-size: .86rem;
+  color: var(--c-earth);
+}
+.review-person span {
+  font-size: .78rem;
+  color: var(--c-forest);
+  font-weight: 600;
+}
+.community-review blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.community-review blockquote p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.review-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+.review-disclaimer {
+  margin: .8rem 0 0;
+  text-align: center;
+  font-size: .78rem;
+  color: var(--c-earth);
 }
 @media (min-width: 44rem) {
-  .testimonials-wrap { grid-template-columns: 1fr 1fr; }
+  .testimonials-wrap { grid-template-columns: repeat(3, 1fr); }
 }
 
 
